@@ -172,6 +172,15 @@
       valueNote: 'Frees up huge desk space for low-sens FPS players.'
     },
     {
+      id: 'logi-pro-x-60', name: 'Logitech G Pro X 60 Lightspeed', brand: 'Logitech G', category: 'keyboard',
+      price: 129.99, msrp: 179.99, rating: 4.4,
+      url: 'https://www.logitechg.com/en-us/shop/p/pro-x-60-wireless-keyboard',
+      highlight: 'A 60% wireless esports board with swappable KEYCONTROL dual-key mapping.',
+      features: ['60% compact layout', 'LIGHTSPEED wireless + Bluetooth', 'GX optical switches', 'KEYCONTROL extra key functions'],
+      tags: ['optical', 'compact60', 'wireless', 'rgb', 'linear', 'premium', 'pro'],
+      valueNote: 'Routinely discounted from its $179.99 MSRP to around $120-130.'
+    },
+    {
       id: 'corsair-k70', name: 'Corsair K70 RGB PRO', brand: 'Corsair', category: 'keyboard',
       price: 139.99, msrp: 169.99, rating: 4.6,
       highlight: 'Full-size mainstay with Cherry MX switches and a sturdy aluminum frame.',
@@ -222,6 +231,15 @@
       valueNote: 'Frequently discounted to a great price for its tier.'
     },
     {
+      id: 'razer-viper-v3-pro', name: 'Razer Viper V3 Pro', brand: 'Razer', category: 'mouse',
+      price: 129.99, msrp: 159.99, rating: 4.8,
+      url: 'https://www.razer.com/gaming-mice/razer-viper-v3-pro',
+      highlight: 'The current esports flagship: ~54g, pro-grade sensor, and 8K-ready wireless.',
+      features: ['~54g ultralight ambidextrous', 'Focus Pro 35K sensor', 'Gen-3 optical switches', '8,000Hz HyperPolling (with adapter)'],
+      tags: ['wireless', 'lightweight', 'ambidextrous', 'fps', 'clawgrip', 'highdpi', 'premium', 'pro'],
+      valueNote: 'Street price has settled well below its $159.99 launch MSRP since the V4 Pro arrived — a strong buy around $120-130.'
+    },
+    {
       id: 'logi-g502x', name: 'Logitech G502 X', brand: 'Logitech G', category: 'mouse',
       price: 59.99, msrp: 79.99, rating: 4.6,
       highlight: 'The legendary feature-loaded mouse with 13 controls and a tuned weight.',
@@ -265,7 +283,7 @@
     },
     {
       id: 'steelseries-arctis-nova-pro', name: 'SteelSeries Arctis Nova Pro Wireless', brand: 'SteelSeries', category: 'headset',
-      price: 279.99, msrp: 349.99, rating: 4.5,
+      price: 249.99, msrp: 349.99, rating: 4.5,
       highlight: 'Flagship audio with active noise cancellation and a hot-swap dual-battery base.',
       features: ['Active noise cancellation', 'Dual-battery hot-swap base', 'Hi-fi drivers', 'Multi-system switching'],
       tags: ['wireless', 'hifi', 'noiseCancel', 'comfortLongSession', 'multiplatform', 'premium'],
@@ -915,6 +933,15 @@
       features: ['Angled 53mm drivers', 'Detachable 10mm mic', 'Memory foam + suede-like pads', 'Multi-platform'],
       tags: ['wired', 'surround', 'detachableMic', 'comfortLongSession', 'multiplatform', 'budget'],
       valueNote: 'A near-default recommendation for wired value.'
+    },
+    {
+      id: 'hyperx-cloud-3-wireless', name: 'HyperX Cloud III Wireless', brand: 'HyperX', category: 'headset',
+      price: 129.99, msrp: 149.99, rating: 4.6,
+      url: 'https://hyperx.com/products/hyperx-cloud-iii-wireless-gaming-headset',
+      highlight: 'The comfort legend goes wireless — up to 120-hour battery and clean 2.4GHz audio.',
+      features: ['Up to 120-hour battery', 'Low-latency 2.4GHz wireless', 'Angled 53mm drivers', 'Detachable 10mm mic'],
+      tags: ['wireless', 'surround', 'detachableMic', 'comfortLongSession', 'multiplatform', 'premium'],
+      valueNote: 'A long-battery wireless pick that regularly dips under $120 on sale.'
     },
     {
       id: 'razer-kraken-v4', name: 'Razer Kraken V4', brand: 'Razer', category: 'headset',
