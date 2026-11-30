@@ -195,6 +195,14 @@
       tags: ['mechanical', 'tkl', 'wired', 'rgb', 'linear', 'budget'],
       valueNote: 'Punches well above its price — a top budget mechanical pick.'
     },
+    {
+      id: 'logi-pro-x-60', name: 'Logitech G Pro X 60 Lightspeed', brand: 'Logitech G', category: 'keyboard',
+      price: 139.99, msrp: 179.99, rating: 4.4,
+      highlight: 'A tournament-ready 60% wireless board with KEYCONTROL remaps baked into the firmware.',
+      features: ['60% compact layout', 'Lightspeed wireless + Bluetooth', 'GX optical switches', 'KEYCONTROL shortcut layers'],
+      tags: ['optical', 'compact60', 'wireless', 'rgb', 'linear', 'premium'],
+      valueNote: 'A splurge at MSRP, but routinely discounted to ~$130–$140 — the compact wireless pick for FPS.'
+    },
 
     /* ---------------- MICE ---------------- */
     {
@@ -220,6 +228,14 @@
       features: ['~58g ambidextrous shape', 'Focus Pro 30K sensor', 'Optical switches', 'HyperSpeed wireless'],
       tags: ['wireless', 'lightweight', 'ambidextrous', 'fps', 'clawgrip', 'highdpi', 'premium'],
       valueNote: 'Frequently discounted to a great price for its tier.'
+    },
+    {
+      id: 'razer-viper-v3-pro', name: 'Razer Viper V3 Pro', brand: 'Razer', category: 'mouse',
+      price: 129.99, msrp: 159.99, rating: 4.8,
+      highlight: 'The current esports benchmark — ~54g, 8K wireless, and a flawless symmetrical shape.',
+      features: ['~54g ambidextrous shell', 'Focus Pro 35K Gen-2 sensor', 'Gen-3 optical switches', '8000Hz HyperPolling wireless'],
+      tags: ['wireless', 'lightweight', 'ambidextrous', 'fps', 'clawgrip', 'highdpi', 'premium'],
+      valueNote: 'Launched at $159.99; with the V4 Pro now out it regularly dips to ~$130 — a better buy than ever.'
     },
     {
       id: 'logi-g502x', name: 'Logitech G502 X', brand: 'Logitech G', category: 'mouse',
@@ -286,6 +302,14 @@
       features: ['Active noise cancellation', '360 Spatial Sound', '~32h battery', 'Soft synthetic-leather pads'],
       tags: ['wireless', 'hifi', 'noiseCancel', 'comfortLongSession', 'playstation', 'premium'],
       valueNote: 'Often discounted hard — a strong deal when it drops near $150.'
+    },
+    {
+      id: 'hyperx-cloud-alpha-wireless', name: 'HyperX Cloud Alpha Wireless', brand: 'HyperX', category: 'headset',
+      price: 169.99, msrp: 199.99, rating: 4.7,
+      highlight: 'The 300-hour battery champ — set it, forget it, and the signature Cloud comfort never quits.',
+      features: ['Up to 300h battery life', 'Dual-chamber 50mm drivers', 'DTS Headphone:X spatial audio', 'Detachable noise-cancelling mic'],
+      tags: ['wireless', 'hifi', 'detachableMic', 'comfortLongSession', 'premium'],
+      valueNote: 'List is $199.99 but it lives around $169 and dips to ~$120 on sale — unmatched battery for the money.'
     },
 
     /* ---------------- CHAIRS ---------------- */
@@ -1191,6 +1215,9 @@
     'logi-superlight-2': 'https://www.logitechg.com/en-us/products/gaming-mice/pro-x-superlight-2.html',
     'razer-deathadder-v3': 'https://www.razer.com/gaming-mice/razer-deathadder-v3-pro',
     'razer-viper-v2': 'https://www.razer.com/gaming-mice/razer-viper-v2-pro',
+    'razer-viper-v3-pro': 'https://www.razer.com/gaming-mice/razer-viper-v3-pro',
+    'logi-pro-x-60': 'https://www.logitechg.com/en-us/products/gaming-keyboards/pro-x-60-wireless-keyboard.html',
+    'hyperx-cloud-alpha-wireless': 'https://hyperx.com/products/hyperx-cloud-alpha-wireless-gaming-headset',
     'logi-g502x': 'https://www.logitechg.com/en-us/products/gaming-mice/g502-x-gaming-mouse.html',
     'steelseries-aerox-3': 'https://steelseries.com/products/aerox-3-wireless-2022',
     'hyperx-cloud-2': 'https://hyperx.com/products/hyperx-cloud-ii-gaming-headset',
