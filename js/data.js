@@ -199,7 +199,7 @@
     /* ---------------- MICE ---------------- */
     {
       id: 'logi-superlight-2', name: 'Logitech G Pro X Superlight 2', brand: 'Logitech G', category: 'mouse',
-      price: 129.99, msrp: 159.99, rating: 4.7,
+      price: 149.99, msrp: 159.99, rating: 4.7,
       highlight: 'The esports standard: ~60g, flawless sensor, multi-day battery.',
       features: ['~60g ultralight', 'HERO 2 sensor (32K DPI)', 'Lightspeed wireless', 'Up to 95h battery'],
       tags: ['wireless', 'lightweight', 'ambidextrous', 'fps', 'clawgrip', 'palmgrip', 'highdpi', 'premium'],
@@ -429,6 +429,15 @@
 
     /* ---------------- KEYBOARDS (more) ---------------- */
     {
+      id: 'keychron-k8-pro', name: 'Keychron K8 Pro (QMK/VIA)', brand: 'Keychron', category: 'keyboard',
+      price: 84.99, msrp: 99.99, rating: 4.6,
+      url: 'https://www.keychron.com/products/keychron-k8-pro-qmk-via-wireless-mechanical-keyboard',
+      highlight: 'Tenkeyless QMK/VIA board with hot-swap sockets and wireless — a tinkerer favorite.',
+      features: ['QMK/VIA fully remappable', 'Hot-swappable switches', 'Bluetooth 5.1 + USB-C wired', 'Double-shot PBT keycaps'],
+      tags: ['mechanical', 'tkl', 'wireless', 'wired', 'hotswap', 'customizable', 'tactile', 'budget'],
+      valueNote: 'Lists at $99.99 and drifts to the mid-$80s on sale — strong value for a programmable wireless board.'
+    },
+    {
       id: 'razer-blackwidow-v4-pro', name: 'Razer BlackWidow V4 Pro', brand: 'Razer', category: 'keyboard',
       price: 199.99, msrp: 229.99, rating: 4.5,
       url: 'https://www.razer.com/gaming-keyboards/razer-blackwidow-v4-pro',
@@ -465,6 +474,15 @@
     },
 
     /* ---------------- MICE (more) ---------------- */
+    {
+      id: 'razer-viper-v3-pro', name: 'Razer Viper V3 Pro', brand: 'Razer', category: 'mouse',
+      price: 119.99, msrp: 159.99, rating: 4.8,
+      url: 'https://www.razer.com/gaming-mice/razer-viper-v3-pro',
+      highlight: 'Ultra-light 54g esports mouse with 8K-polling wireless — a pro-circuit staple.',
+      features: ['54g ambidextrous shape', 'Focus Pro 35K optical sensor', '8000Hz HyperPolling wireless', '95-hour battery life'],
+      tags: ['wireless', 'ambidextrous', 'righthanded', 'fps', 'lightweight', 'highdpi', 'pro', 'premium'],
+      valueNote: 'List is $159.99 but it now routinely sells near $120 as the V4 Pro arrives — watch for sub-$120 dips.'
+    },
     {
       id: 'razer-basilisk-v3', name: 'Razer Basilisk V3', brand: 'Razer', category: 'mouse',
       price: 49.99, msrp: 69.99, rating: 4.7,
@@ -504,8 +522,17 @@
 
     /* ---------------- HEADSETS (more) ---------------- */
     {
+      id: 'steelseries-arctis-nova-5', name: 'SteelSeries Arctis Nova 5 Wireless', brand: 'SteelSeries', category: 'headset',
+      price: 109.99, msrp: 129.99, rating: 4.4,
+      url: 'https://steelseries.com/gaming-headsets/arctis-nova-5-wireless',
+      highlight: 'Multi-system 2.4GHz + Bluetooth wireless with a companion app and 300+ game audio presets.',
+      features: ['2.4GHz + Bluetooth wireless', 'Nova Companion app EQ presets', 'Retractable ClearCast mic', '60-hour battery, fast charge'],
+      tags: ['wireless', 'detachableMic', 'comfortLongSession', 'multiplatform', 'surround'],
+      valueNote: 'Launched at $129.99 and has settled around $100-$110, with frequent sub-$100 sales — a headset value pick.'
+    },
+    {
       id: 'hyperx-cloud-alpha', name: 'HyperX Cloud Alpha', brand: 'HyperX', category: 'headset',
-      price: 79.99, msrp: 99.99, rating: 4.7,
+      price: 69.99, msrp: 99.99, rating: 4.7,
       url: 'https://hyperx.com/products/hyperx-cloud-alpha-gaming-headset',
       highlight: 'Dual-chamber drivers and legendary comfort make this a wired value champ.',
       features: ['Dual-chamber drivers', 'Detachable mic', 'Memory-foam + leatherette', 'Durable aluminum frame'],
