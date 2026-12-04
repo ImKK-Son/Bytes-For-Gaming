@@ -199,7 +199,7 @@
     /* ---------------- MICE ---------------- */
     {
       id: 'logi-superlight-2', name: 'Logitech G Pro X Superlight 2', brand: 'Logitech G', category: 'mouse',
-      price: 129.99, msrp: 159.99, rating: 4.7,
+      price: 149.99, msrp: 159.99, rating: 4.7,
       highlight: 'The esports standard: ~60g, flawless sensor, multi-day battery.',
       features: ['~60g ultralight', 'HERO 2 sensor (32K DPI)', 'Lightspeed wireless', 'Up to 95h battery'],
       tags: ['wireless', 'lightweight', 'ambidextrous', 'fps', 'clawgrip', 'palmgrip', 'highdpi', 'premium'],
@@ -249,7 +249,7 @@
     /* ---------------- HEADSETS ---------------- */
     {
       id: 'hyperx-cloud-2', name: 'HyperX Cloud II', brand: 'HyperX', category: 'headset',
-      price: 79.99, msrp: 99.99, rating: 4.7,
+      price: 59.99, msrp: 99.99, rating: 4.7,
       highlight: 'The legendary comfort-king headset that has topped budget lists for years.',
       features: ['Memory-foam ear cushions', 'Virtual 7.1 surround', 'Detachable noise-cancel mic', 'Multi-platform'],
       tags: ['wired', 'surround', 'detachableMic', 'comfortLongSession', 'multiplatform', 'budget'],
@@ -1048,6 +1048,34 @@
       features: ['1080p/60 video', 'Sony STARVIS sensor', 'Manual Camera Hub controls', 'Onboard memory'],
       tags: ['1080p', 'autofocus', 'lowlight', 'streaming', 'wired', 'premium'],
       valueNote: 'Excellent 1080p streaming image with pro software control.'
+    },
+
+    /* ---------------- NEW ARRIVALS ---------------- */
+    {
+      id: 'razer-viper-v3-pro', name: 'Razer Viper V3 Pro', brand: 'Razer', category: 'mouse',
+      price: 129.99, msrp: 159.99, rating: 4.8,
+      url: 'https://www.razer.com/gaming-mice/razer-viper-v3-pro',
+      highlight: 'The esports pros’ pick — ultra-light, flawless 8K wireless tracking, and marathon battery.',
+      features: ['54g ultralight shell', 'Focus Pro 35K optical sensor', 'True 8000Hz HyperPolling wireless', 'Up to 95h battery'],
+      tags: ['pc', 'wireless', 'fps', 'lightweight', 'ambidextrous', 'esports', 'premium', 'rightHanded'],
+      valueNote: 'A rare street discount off the $159.99 MSRP makes the reigning esports champ mouse easier to justify.'
+    },
+    {
+      id: 'keychron-k8-pro', name: 'Keychron K8 Pro (QMK/VIA)', brand: 'Keychron', category: 'keyboard',
+      price: 89.99, msrp: 99.99, rating: 4.6,
+      url: 'https://www.keychron.com/products/keychron-k8-pro-qmk-via-wireless-mechanical-keyboard',
+      highlight: 'A fully QMK/VIA-programmable TKL that works wired or wireless on Mac and Windows.',
+      features: ['QMK/VIA fully remappable', 'Hot-swappable switches', 'Bluetooth 5.1 + USB-C wired', 'Double-shot PBT keycaps'],
+      tags: ['pc', 'mac', 'wireless', 'wired', 'tkl', 'mechanical', 'hotswap', 'customizable', 'budget'],
+      valueNote: 'One of the cheapest routes into real QMK/VIA customization with a hot-swap board.'
+    },
+    {
+      id: 'turtle-beach-stealth-600-g3', name: 'Turtle Beach Stealth 600 Gen 3', brand: 'Turtle Beach', category: 'headset',
+      price: 99.99, msrp: 99.99, rating: 4.4,
+      highlight: 'A jack-of-all-trades wireless headset that hops between PC, console, and mobile with ease.',
+      features: ['80h battery life', 'Swappable 2.4GHz + Bluetooth', '50mm Nanoclear drivers', 'Flip-to-mute mic'],
+      tags: ['pc', 'console', 'wireless', 'bluetooth', 'longBattery', 'multiplatform', 'budget', 'comfortGrip'],
+      valueNote: 'Huge battery and multi-platform flexibility for a $100 price — strong value for a wireless set.'
     }
   ];
 
