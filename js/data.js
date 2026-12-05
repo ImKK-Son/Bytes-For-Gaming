@@ -1048,6 +1048,34 @@
       features: ['1080p/60 video', 'Sony STARVIS sensor', 'Manual Camera Hub controls', 'Onboard memory'],
       tags: ['1080p', 'autofocus', 'lowlight', 'streaming', 'wired', 'premium'],
       valueNote: 'Excellent 1080p streaming image with pro software control.'
+    },
+
+    /* ---------------- NEW ADDITIONS (2026 refresh) ---------------- */
+    {
+      id: 'razer-viper-v3-pro', name: 'Razer Viper V3 Pro', brand: 'Razer', category: 'mouse',
+      price: 139.99, msrp: 159.99, rating: 4.8,
+      url: 'https://www.razer.com/gaming-mice/razer-viper-v3-pro',
+      highlight: 'The current esports benchmark: ~54g, 8K wireless polling, and a flawless Focus Pro 35K sensor.',
+      features: ['~54g ultralight', 'Focus Pro 35K optical sensor', 'HyperPolling 8000 Hz wireless', 'Up to 95h battery'],
+      tags: ['wireless', 'lightweight', 'ambidextrous', 'fps', 'clawgrip', 'palmgrip', 'highdpi', 'pro', 'premium'],
+      valueNote: 'Widely adopted by pros; often discounted toward $120, which makes it a strong buy against MSRP.'
+    },
+    {
+      id: 'steelseries-apex-pro-tkl-gen3', name: 'SteelSeries Apex Pro TKL Gen 3', brand: 'SteelSeries', category: 'keyboard',
+      price: 199.99, msrp: 239.99, rating: 4.7,
+      url: 'https://steelseries.com/gaming-keyboards/apex-pro-tkl-gen-3',
+      highlight: 'OmniPoint 3.0 magnetic switches with adjustable actuation and Rapid Trigger — the analog board to beat for FPS.',
+      features: ['OmniPoint 3.0 Hall-effect switches', 'Per-key adjustable actuation (0.1–4.0mm)', 'Rapid Trigger + Rapid Tap', 'OLED Smart Display'],
+      tags: ['mechanical', 'tkl', 'wired', 'linear', 'rgb', 'pro', 'premium'],
+      valueNote: 'Expensive at list, but regularly drops toward $175, where its analog features are a standout for competitive play.'
+    },
+    {
+      id: 'turtle-beach-stealth-600-g3', name: 'Turtle Beach Stealth 600 Gen 3', brand: 'Turtle Beach', category: 'headset',
+      price: 89.99, msrp: 99.99, rating: 4.4,
+      highlight: 'A rare sub-$100 multi-platform wireless headset with big 80h battery life and solid 50mm drivers.',
+      features: ['Up to 80h battery', 'Swappable platform (Xbox / PS / PC)', '50mm Nanoclear drivers', 'Flip-to-mute mic'],
+      tags: ['wireless', 'multiplatform', 'comfortLongSession', 'detachableMic', 'budget'],
+      valueNote: 'Excellent value — frequently drops to ~$80, undercutting most wireless rivals on battery and comfort.'
     }
   ];
 
