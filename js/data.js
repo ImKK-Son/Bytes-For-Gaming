@@ -1048,6 +1048,35 @@
       features: ['1080p/60 video', 'Sony STARVIS sensor', 'Manual Camera Hub controls', 'Onboard memory'],
       tags: ['1080p', 'autofocus', 'lowlight', 'streaming', 'wired', 'premium'],
       valueNote: 'Excellent 1080p streaming image with pro software control.'
+    },
+
+    /* ---------------- NEW ARRIVALS (added 2026-12-06) ---------------- */
+    {
+      id: 'razer-viper-v3-pro', name: 'Razer Viper V3 Pro', brand: 'Razer', category: 'mouse',
+      price: 149.99, msrp: 159.99, rating: 4.8,
+      url: 'https://www.razer.com/gaming-mice/razer-viper-v3-pro',
+      highlight: 'The esports-standard ultralight: ~54g, 8K wireless, and a 95-hour battery.',
+      features: ['~54g symmetrical shape', 'Focus Pro 35K Gen-2 sensor', '8000Hz HyperPolling wireless', '~95h battery life'],
+      tags: ['wireless', 'lightweight', 'ambidextrous', 'fps', 'clawgrip', 'highdpi', 'premium'],
+      valueNote: 'The pro-tournament favorite; list is $159.99 but it regularly dips to ~$120–130 on sale.'
+    },
+    {
+      id: 'keychron-k8-pro', name: 'Keychron K8 Pro (QMK/VIA)', brand: 'Keychron', category: 'keyboard',
+      price: 94.99, msrp: 99.99, rating: 4.6,
+      url: 'https://www.keychron.com/products/keychron-k8-pro-qmk-via-wireless-mechanical-keyboard',
+      highlight: 'A hot-swap TKL with full QMK/VIA remapping and wireless — enthusiast features for under $100.',
+      features: ['TKL (87-key) layout', 'Hot-swap + QMK/VIA remapping', 'Bluetooth 5.1 + wired USB-C', 'Gasket-mounted, double-shot keycaps'],
+      tags: ['mechanical', 'tkl', 'wireless', 'wired', 'hotswap', 'tactile', 'linear', 'rgb'],
+      valueNote: 'The easiest way into fully programmable wireless typing without sourcing a custom build.'
+    },
+    {
+      id: 'steelseries-arctis-nova-5', name: 'SteelSeries Arctis Nova 5 Wireless', brand: 'SteelSeries', category: 'headset',
+      price: 119.99, msrp: 129.99, rating: 4.4,
+      url: 'https://steelseries.com/gaming-headsets/arctis-nova-5-wireless',
+      highlight: 'Mid-range wireless with a companion app that swaps hundreds of game audio presets from your phone.',
+      features: ['2.4GHz wireless (PC/PS/Switch)', 'Arctis Nova app audio presets', 'Retractable ClearCast Gen 2 mic', '~60h battery with fast charge'],
+      tags: ['wireless', 'hifi', 'detachableMic', 'comfortLongSession', 'multiplatform', 'budget'],
+      valueNote: 'A lot of wireless headset for the money; frequently drops under $100.'
     }
   ];
 
