@@ -1048,6 +1048,35 @@
       features: ['1080p/60 video', 'Sony STARVIS sensor', 'Manual Camera Hub controls', 'Onboard memory'],
       tags: ['1080p', 'autofocus', 'lowlight', 'streaming', 'wired', 'premium'],
       valueNote: 'Excellent 1080p streaming image with pro software control.'
+    },
+
+    /* ---- 2026-12 additions (pricing checked against current street prices) ---- */
+    {
+      id: 'razer-viper-v3-pro', name: 'Razer Viper V3 Pro', brand: 'Razer', category: 'mouse',
+      price: 119.99, msrp: 159.99, rating: 4.8,
+      url: 'https://www.razer.com/gaming-mice/razer-viper-v3-pro',
+      highlight: 'The esports champion: ~54g, 8K HyperPolling wireless, and the flagship Focus Pro 35K sensor.',
+      features: ['~54g ultralight symmetrical shape', 'Focus Pro 35K optical sensor', '8000Hz HyperPolling wireless', 'Up to 95h battery'],
+      tags: ['wireless', 'lightweight', 'ambidextrous', 'fps', 'clawgrip', 'palmgrip', 'highdpi', 'premium'],
+      valueNote: 'Price down: with the Viper V4 Pro out, the V3 Pro now sells ~25% below its $159.99 launch MSRP — the pro-tier pick for less.'
+    },
+    {
+      id: 'steelseries-apex-pro-tkl-gen3', name: 'SteelSeries Apex Pro TKL Gen 3', brand: 'SteelSeries', category: 'keyboard',
+      price: 199.99, msrp: 239.99, rating: 4.6,
+      url: 'https://steelseries.com/products/apex-pro-tkl-gen-3',
+      highlight: 'Adjustable Hall-effect OmniPoint 3.0 switches with rapid trigger and per-key actuation.',
+      features: ['OmniPoint 3.0 analog Hall-effect switches', 'Adjustable 0.1–4.0mm actuation', 'Rapid Trigger + per-key dual-bind', 'OLED smart display'],
+      tags: ['optical', 'tkl', 'wired', 'rgb', 'linear', 'premium'],
+      valueNote: 'Price mixed: MSRP has crept up to ~$239.99 since the $189.99 launch, but street deals regularly dip under $180.'
+    },
+    {
+      id: 'corsair-k65-plus-wireless', name: 'Corsair K65 Plus Wireless', brand: 'Corsair', category: 'keyboard',
+      price: 119.99, msrp: 159.99, rating: 4.6,
+      url: 'https://www.corsair.com/us/en/p/keyboards/ch-91d401l-na/k65-plus-wireless-75-percent-rgb-mechanical-gaming-keyboard-ch-91d401l-na',
+      highlight: 'A pre-lubed, gasket-mounted 75% board with great sound and triple-mode wireless at a fair price.',
+      features: ['75% layout with volume wheel', 'Pre-lubed hot-swap MLX Red linears', 'Gasket mount + sound dampening', '2.4GHz, Bluetooth, and USB-C'],
+      tags: ['mechanical', 'tkl', 'wireless', 'rgb', 'linear', 'hotswap', 'premium'],
+      valueNote: 'Price down: now commonly $119.99 (Amazon lows near $109.99) versus the $159.99 launch MSRP — strong value.'
     }
   ];
 
