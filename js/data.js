@@ -131,7 +131,7 @@
     },
     {
       id: 'sony-dualsense', name: 'Sony DualSense Wireless Controller', brand: 'Sony', category: 'controller',
-      price: 69.99, msrp: 74.99, rating: 4.7,
+      price: 74.99, msrp: 74.99, rating: 4.7,
       highlight: 'Haptic feedback and adaptive triggers make PS5 games feel alive.',
       features: ['Haptic feedback', 'Adaptive triggers', 'Built-in mic', 'USB-C rechargeable'],
       tags: ['playstation', 'pc', 'wireless', 'premium', 'comfortGrip'],
@@ -1048,6 +1048,33 @@
       features: ['1080p/60 video', 'Sony STARVIS sensor', 'Manual Camera Hub controls', 'Onboard memory'],
       tags: ['1080p', 'autofocus', 'lowlight', 'streaming', 'wired', 'premium'],
       valueNote: 'Excellent 1080p streaming image with pro software control.'
+    },
+
+    /* ---- NEW ADDITIONS (Dec 2026) ---- */
+    {
+      id: 'razer-viper-v3-pro', name: 'Razer Viper V3 Pro', brand: 'Razer', category: 'mouse',
+      price: 129.99, msrp: 159.99, rating: 4.6,
+      url: 'https://www.razer.com/gaming-mice/razer-viper-v3-pro',
+      highlight: 'The esports-champion wireless mouse — ultralight, 8K polling, and a 95-hour battery.',
+      features: ['54g ultralight shell', 'Focus Pro 35K optical sensor', '8000 Hz HyperPolling wireless', 'Up to 95-hour battery'],
+      tags: ['wireless', 'lightweight', 'ambidextrous', 'fps', 'clawgrip', 'highdpi', 'premium'],
+      valueNote: 'A pro-tier FPS mouse that has settled below its $159.99 launch MSRP since the V4 Pro arrived.'
+    },
+    {
+      id: 'steelseries-apex-pro-gen3', name: 'SteelSeries Apex Pro TKL Gen 3', brand: 'SteelSeries', category: 'keyboard',
+      price: 199.99, msrp: 239.99, rating: 4.5,
+      highlight: 'Adjustable hall-effect switches with Rapid Tap for the fastest possible counter-strafing.',
+      features: ['OmniPoint 3.0 adjustable actuation', 'Rapid Tap + Rapid Trigger', 'OLED Smart Display', 'Optional wireless model'],
+      tags: ['mechanical', 'tkl', 'wired', 'wireless', 'rgb', 'linear', 'premium'],
+      valueNote: 'The benchmark hall-effect board; frequently dips toward ~$175 on sale from its $239.99 MSRP.'
+    },
+    {
+      id: 'hyperx-cloud-3-wireless', name: 'HyperX Cloud III Wireless', brand: 'HyperX', category: 'headset',
+      price: 149.99, msrp: 169.99, rating: 4.6,
+      highlight: 'A marathon-battery wireless headset with the signature plush Cloud comfort.',
+      features: ['Up to 120-hour battery', '2.4GHz low-latency wireless', 'DTS Headphone:X spatial audio', 'Detachable noise-canceling mic'],
+      tags: ['wireless', 'surround', 'detachableMic', 'comfortLongSession', 'multiplatform', 'premium'],
+      valueNote: 'Outstanding battery life and comfort; a strong value against pricier flagship wireless headsets.'
     }
   ];
 
