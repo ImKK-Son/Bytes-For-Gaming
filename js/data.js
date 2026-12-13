@@ -207,7 +207,7 @@
     },
     {
       id: 'razer-deathadder-v3', name: 'Razer DeathAdder V3 Pro', brand: 'Razer', category: 'mouse',
-      price: 119.99, msrp: 149.99, rating: 4.7,
+      price: 79.99, msrp: 149.99, rating: 4.7,
       highlight: 'The ergonomic icon, reborn ultralight for serious FPS players.',
       features: ['Ergonomic right-handed shape', '~63g', 'Focus Pro 30K sensor', 'HyperSpeed wireless'],
       tags: ['wireless', 'lightweight', 'ergonomic', 'righthanded', 'fps', 'palmgrip', 'highdpi', 'premium'],
@@ -249,7 +249,7 @@
     /* ---------------- HEADSETS ---------------- */
     {
       id: 'hyperx-cloud-2', name: 'HyperX Cloud II', brand: 'HyperX', category: 'headset',
-      price: 79.99, msrp: 99.99, rating: 4.7,
+      price: 49.99, msrp: 79.99, rating: 4.7,
       highlight: 'The legendary comfort-king headset that has topped budget lists for years.',
       features: ['Memory-foam ear cushions', 'Virtual 7.1 surround', 'Detachable noise-cancel mic', 'Multi-platform'],
       tags: ['wired', 'surround', 'detachableMic', 'comfortLongSession', 'multiplatform', 'budget'],
@@ -1048,6 +1048,35 @@
       features: ['1080p/60 video', 'Sony STARVIS sensor', 'Manual Camera Hub controls', 'Onboard memory'],
       tags: ['1080p', 'autofocus', 'lowlight', 'streaming', 'wired', 'premium'],
       valueNote: 'Excellent 1080p streaming image with pro software control.'
+    },
+
+    /* ---------------- NEW ARRIVALS ---------------- */
+    {
+      id: '8bitdo-ultimate-2c', name: '8BitDo Ultimate 2C Wireless', brand: '8BitDo', category: 'controller',
+      price: 24.99, msrp: 29.99, rating: 4.6,
+      url: 'https://shop.8bitdo.com/products/8bitdo-ultimate-2c-wireless-controller',
+      highlight: 'A ~$30 controller with Hall-effect sticks that punches far above its price.',
+      features: ['Hall-effect joysticks (drift-proof)', '2.4G wireless + USB-C', 'Rumble vibration', 'Works on PC, Switch, Android'],
+      tags: ['pc', 'switch', 'mobile', 'wireless', 'budget', 'hallEffect', 'comfortGrip'],
+      valueNote: 'Arguably the best value controller you can buy — drift-proof sticks for the price of lunch.'
+    },
+    {
+      id: 'razer-basilisk-v3-x', name: 'Razer Basilisk V3 X HyperSpeed', brand: 'Razer', category: 'mouse',
+      price: 59.99, msrp: 69.99, rating: 4.6,
+      url: 'https://www.razer.com/gaming-mice/razer-basilisk-v3-x-hyperspeed',
+      highlight: 'Wireless Basilisk ergonomics with HyperSpeed + Bluetooth and marathon battery life.',
+      features: ['HyperSpeed wireless + Bluetooth', '9 programmable controls', '18K optical sensor', 'Up to 535h battery (AA)'],
+      tags: ['wireless', 'ergonomic', 'righthanded', 'mmo', 'palmgrip', 'budget'],
+      valueNote: 'The cheapest way into a wireless Basilisk — superb value for an ergonomic right-handed main.'
+    },
+    {
+      id: 'steelseries-arctis-nova-5', name: 'SteelSeries Arctis Nova 5 Wireless', brand: 'SteelSeries', category: 'headset',
+      price: 99.99, msrp: 129.99, rating: 4.4,
+      url: 'https://steelseries.com/gaming-headsets/arctis-nova-5-wireless',
+      highlight: 'Dual-wireless comfort with a companion app packing 100+ game audio presets.',
+      features: ['2.4GHz + Bluetooth', 'Companion-app EQ presets', 'Retractable ClearCast mic', '~60h battery (swappable)'],
+      tags: ['wireless', 'hifi', 'detachableMic', 'comfortLongSession', 'multiplatform'],
+      valueNote: 'A great mid-range all-rounder; the app audio presets are a genuinely useful edge.'
     }
   ];
 
