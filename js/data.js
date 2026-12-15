@@ -131,7 +131,7 @@
     },
     {
       id: 'sony-dualsense', name: 'Sony DualSense Wireless Controller', brand: 'Sony', category: 'controller',
-      price: 69.99, msrp: 74.99, rating: 4.7,
+      price: 74.99, msrp: 74.99, rating: 4.7,
       highlight: 'Haptic feedback and adaptive triggers make PS5 games feel alive.',
       features: ['Haptic feedback', 'Adaptive triggers', 'Built-in mic', 'USB-C rechargeable'],
       tags: ['playstation', 'pc', 'wireless', 'premium', 'comfortGrip'],
@@ -199,11 +199,20 @@
     /* ---------------- MICE ---------------- */
     {
       id: 'logi-superlight-2', name: 'Logitech G Pro X Superlight 2', brand: 'Logitech G', category: 'mouse',
-      price: 129.99, msrp: 159.99, rating: 4.7,
+      price: 149.99, msrp: 159.99, rating: 4.7,
       highlight: 'The esports standard: ~60g, flawless sensor, multi-day battery.',
       features: ['~60g ultralight', 'HERO 2 sensor (32K DPI)', 'Lightspeed wireless', 'Up to 95h battery'],
       tags: ['wireless', 'lightweight', 'ambidextrous', 'fps', 'clawgrip', 'palmgrip', 'highdpi', 'premium'],
       valueNote: 'Used by a huge share of pros; expensive but the gold standard.'
+    },
+    {
+      id: 'logi-superlight-2-dex', name: 'Logitech G Pro X Superlight 2 DEX', brand: 'Logitech G', category: 'mouse',
+      price: 149.99, msrp: 159.99, rating: 4.6,
+      url: 'https://www.logitechg.com/en-us/shop/p/pro-x-superlight-2-dex',
+      highlight: 'The Superlight 2 in an ergonomic right-hand shape built with pros for all-day comfort.',
+      features: ['~60g ergonomic shell', 'HERO 2 sensor (44K DPI)', '8K Lightspeed wireless', 'Up to 95h battery'],
+      tags: ['wireless', 'lightweight', 'righthanded', 'fps', 'clawgrip', 'palmgrip', 'highdpi', 'premium'],
+      valueNote: 'Same flawless internals as the Superlight 2, with a comfier shape for larger hands.'
     },
     {
       id: 'razer-deathadder-v3', name: 'Razer DeathAdder V3 Pro', brand: 'Razer', category: 'mouse',
@@ -717,6 +726,15 @@
       valueNote: 'An incredible feature set for the price; a top budget-pro pick.'
     },
     {
+      id: '8bitdo-ultimate-2c', name: '8BitDo Ultimate 2C Wireless', brand: '8BitDo', category: 'controller',
+      price: 29.99, msrp: 29.99, rating: 4.6,
+      url: 'https://shop.8bitdo.com/products/8bitdo-ultimate-2c-wireless-controller',
+      highlight: 'Drift-proof Hall-effect sticks for about $30 — the budget-controller bargain to beat.',
+      features: ['Hall-effect joysticks (drift-proof)', '2.4G + USB-C wired', 'Custom profiles via app', 'Lightweight comfort grip'],
+      tags: ['pc', 'wireless', 'wired', 'budget', 'hallEffect', 'customizable', 'comfortGrip'],
+      valueNote: 'Astonishing value — Hall-effect sticks at a price that undercuts almost everything.'
+    },
+    {
       id: 'razer-wolverine-v3-pro', name: 'Razer Wolverine V3 Pro', brand: 'Razer', category: 'controller',
       price: 199.99, msrp: 199.99, rating: 4.3,
       url: 'https://www.razer.com/console-controllers/razer-wolverine-v3-pro',
@@ -915,6 +933,15 @@
       features: ['Angled 53mm drivers', 'Detachable 10mm mic', 'Memory foam + suede-like pads', 'Multi-platform'],
       tags: ['wired', 'surround', 'detachableMic', 'comfortLongSession', 'multiplatform', 'budget'],
       valueNote: 'A near-default recommendation for wired value.'
+    },
+    {
+      id: 'hyperx-cloud-3-wireless', name: 'HyperX Cloud III Wireless', brand: 'HyperX', category: 'headset',
+      price: 149.99, msrp: 169.99, rating: 4.6,
+      url: 'https://hyperx.com/products/hyperx-cloud-iii-wireless-gaming-headset',
+      highlight: 'The Cloud III comfort with 120-hour battery life and lag-free 2.4GHz wireless.',
+      features: ['Up to 120h battery', '2.4GHz wireless (USB-C dongle)', 'Angled 53mm drivers', 'DTS Headphone:X spatial audio'],
+      tags: ['wireless', 'surround', 'detachableMic', 'comfortLongSession', 'multiplatform', 'premium'],
+      valueNote: 'Marathon battery life and the familiar Cloud comfort; a top value wireless pick.'
     },
     {
       id: 'razer-kraken-v4', name: 'Razer Kraken V4', brand: 'Razer', category: 'headset',
