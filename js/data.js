@@ -199,7 +199,7 @@
     /* ---------------- MICE ---------------- */
     {
       id: 'logi-superlight-2', name: 'Logitech G Pro X Superlight 2', brand: 'Logitech G', category: 'mouse',
-      price: 129.99, msrp: 159.99, rating: 4.7,
+      price: 149.99, msrp: 159.99, rating: 4.7,
       highlight: 'The esports standard: ~60g, flawless sensor, multi-day battery.',
       features: ['~60g ultralight', 'HERO 2 sensor (32K DPI)', 'Lightspeed wireless', 'Up to 95h battery'],
       tags: ['wireless', 'lightweight', 'ambidextrous', 'fps', 'clawgrip', 'palmgrip', 'highdpi', 'premium'],
@@ -249,7 +249,7 @@
     /* ---------------- HEADSETS ---------------- */
     {
       id: 'hyperx-cloud-2', name: 'HyperX Cloud II', brand: 'HyperX', category: 'headset',
-      price: 79.99, msrp: 99.99, rating: 4.7,
+      price: 59.99, msrp: 99.99, rating: 4.7,
       highlight: 'The legendary comfort-king headset that has topped budget lists for years.',
       features: ['Memory-foam ear cushions', 'Virtual 7.1 surround', 'Detachable noise-cancel mic', 'Multi-platform'],
       tags: ['wired', 'surround', 'detachableMic', 'comfortLongSession', 'multiplatform', 'budget'],
@@ -1048,6 +1048,35 @@
       features: ['1080p/60 video', 'Sony STARVIS sensor', 'Manual Camera Hub controls', 'Onboard memory'],
       tags: ['1080p', 'autofocus', 'lowlight', 'streaming', 'wired', 'premium'],
       valueNote: 'Excellent 1080p streaming image with pro software control.'
+    },
+
+    /* ---- NEW ARRIVALS ---- */
+    {
+      id: 'glorious-model-d2-wireless', name: 'Glorious Model D 2 Wireless', brand: 'Glorious', category: 'mouse',
+      price: 79.99, msrp: 99.99, rating: 4.6,
+      url: 'https://www.gloriousgaming.com/products/model-d-2-wireless',
+      highlight: 'A ~64g ergonomic right-handed ultralight that goes wireless without ballooning the price.',
+      features: ['~64g ergonomic shell', 'BAMF 2.0 26K optical sensor', '2.4GHz wireless + USB-C', 'Up to ~210h battery'],
+      tags: ['righthanded', 'ergonomic', 'lightweight', 'wireless', 'fps', 'palmgrip', 'highdpi', 'premium'],
+      valueNote: 'A comfy right-handed ultralight that frequently dips below MSRP — strong value for a wireless ergo mouse.'
+    },
+    {
+      id: 'razer-barracuda-x', name: 'Razer Barracuda X (2022)', brand: 'Razer', category: 'headset',
+      price: 69.99, msrp: 99.99, rating: 4.4,
+      url: 'https://www.razer.com/gaming-headsets/razer-barracuda-x',
+      highlight: 'A light multi-platform wireless headset that jumps between PC, PS5, Switch, and phone.',
+      features: ['~250g lightweight', '2.4GHz USB-C dongle + Bluetooth', 'Detachable mic', '40mm TriForce drivers'],
+      tags: ['wireless', 'lightweight', 'detachableMic', 'comfortLongSession', 'multiplatform', 'budget'],
+      valueNote: 'Dual 2.4GHz + Bluetooth on nearly any device at a budget price; often on sale near $60.'
+    },
+    {
+      id: 'keychron-k8-pro', name: 'Keychron K8 Pro (QMK/VIA)', brand: 'Keychron', category: 'keyboard',
+      price: 74.99, msrp: 99.99, rating: 4.7,
+      url: 'https://www.keychron.com/products/keychron-k8-pro-qmk-via-wireless-mechanical-keyboard',
+      highlight: 'A TKL wireless board with full QMK/VIA programming and hot-swap sockets.',
+      features: ['87-key TKL layout', 'QMK/VIA fully programmable', 'Hot-swappable switches', 'Bluetooth + USB-C, Mac & Windows'],
+      tags: ['mechanical', 'tkl', 'wireless', 'wired', 'hotswap', 'tactile', 'budget'],
+      valueNote: 'A rare QMK/VIA wireless TKL at a budget price — frequently discounted to ~$75.'
     }
   ];
 
