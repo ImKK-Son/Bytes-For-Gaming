@@ -199,7 +199,7 @@
     /* ---------------- MICE ---------------- */
     {
       id: 'logi-superlight-2', name: 'Logitech G Pro X Superlight 2', brand: 'Logitech G', category: 'mouse',
-      price: 129.99, msrp: 159.99, rating: 4.7,
+      price: 149.99, msrp: 159.99, rating: 4.7,
       highlight: 'The esports standard: ~60g, flawless sensor, multi-day battery.',
       features: ['~60g ultralight', 'HERO 2 sensor (32K DPI)', 'Lightspeed wireless', 'Up to 95h battery'],
       tags: ['wireless', 'lightweight', 'ambidextrous', 'fps', 'clawgrip', 'palmgrip', 'highdpi', 'premium'],
@@ -249,7 +249,7 @@
     /* ---------------- HEADSETS ---------------- */
     {
       id: 'hyperx-cloud-2', name: 'HyperX Cloud II', brand: 'HyperX', category: 'headset',
-      price: 79.99, msrp: 99.99, rating: 4.7,
+      price: 59.99, msrp: 99.99, rating: 4.7,
       highlight: 'The legendary comfort-king headset that has topped budget lists for years.',
       features: ['Memory-foam ear cushions', 'Virtual 7.1 surround', 'Detachable noise-cancel mic', 'Multi-platform'],
       tags: ['wired', 'surround', 'detachableMic', 'comfortLongSession', 'multiplatform', 'budget'],
@@ -265,7 +265,7 @@
     },
     {
       id: 'steelseries-arctis-nova-pro', name: 'SteelSeries Arctis Nova Pro Wireless', brand: 'SteelSeries', category: 'headset',
-      price: 279.99, msrp: 349.99, rating: 4.5,
+      price: 259.99, msrp: 349.99, rating: 4.5,
       highlight: 'Flagship audio with active noise cancellation and a hot-swap dual-battery base.',
       features: ['Active noise cancellation', 'Dual-battery hot-swap base', 'Hi-fi drivers', 'Multi-system switching'],
       tags: ['wireless', 'hifi', 'noiseCancel', 'comfortLongSession', 'multiplatform', 'premium'],
@@ -1048,6 +1048,35 @@
       features: ['1080p/60 video', 'Sony STARVIS sensor', 'Manual Camera Hub controls', 'Onboard memory'],
       tags: ['1080p', 'autofocus', 'lowlight', 'streaming', 'wired', 'premium'],
       valueNote: 'Excellent 1080p streaming image with pro software control.'
+    },
+
+    /* ---------------- NEW ADDITIONS ---------------- */
+    {
+      id: 'sony-pulse-elite', name: 'Sony PULSE Elite Wireless Headset', brand: 'Sony', category: 'headset',
+      price: 149.99, msrp: 149.99, rating: 4.4,
+      url: 'https://www.playstation.com/accessories/pulse-elite-wireless-headset/',
+      highlight: 'Sony\u2019s flagship PS5 headset with planar drivers, a retractable boom mic, and a charging hanger.',
+      features: ['Planar magnetic drivers', 'AI-enhanced noise rejection', 'PS Link lossless wireless', 'Charging hanger included'],
+      tags: ['wireless', 'hifi', 'comfortLongSession', 'playstation', 'premium'],
+      valueNote: 'Rarely discounted, but the planar drivers punch well above the price for a first-party headset.'
+    },
+    {
+      id: 'glorious-model-d2-wireless', name: 'Glorious Model D 2 Wireless', brand: 'Glorious', category: 'mouse',
+      price: 79.99, msrp: 99.99, rating: 4.5,
+      url: 'https://www.gloriousgaming.com/products/model-d-2-wireless',
+      highlight: 'An ergonomic ~65g wireless ultralight with a top-tier sensor for right-handed grips.',
+      features: ['~65g ergonomic shape', 'BAMF 2.0 26K sensor', 'Up to 120h battery', 'Optical switches'],
+      tags: ['wireless', 'lightweight', 'fps', 'palmgrip', 'clawgrip', 'highdpi', 'premium'],
+      valueNote: 'The ergonomic sibling to the Model O 2 \u2014 frequently drops near $70, a strong ultralight value.'
+    },
+    {
+      id: 'keychron-v1-max', name: 'Keychron V1 Max (QMK/VIA)', brand: 'Keychron', category: 'keyboard',
+      price: 99.99, msrp: 114.99, rating: 4.6,
+      url: 'https://www.keychron.com/products/keychron-v1-max-qmk-via-wireless-custom-mechanical-keyboard',
+      highlight: 'A 75% wireless gasket-mounted board with QMK/VIA and 8K polling at a wallet-friendly price.',
+      features: ['75% layout with knob', 'Tri-mode wireless + 8K polling', 'Gasket mount, hot-swap', 'QMK/VIA, huge battery'],
+      tags: ['mechanical', 'tkl', 'wireless', 'wired', 'hotswap', 'tactile', 'linear', 'budget'],
+      valueNote: 'Brings the Q-series enthusiast feel to a wireless board for roughly half the price.'
     }
   ];
 
