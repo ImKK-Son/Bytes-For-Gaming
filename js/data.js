@@ -199,7 +199,7 @@
     /* ---------------- MICE ---------------- */
     {
       id: 'logi-superlight-2', name: 'Logitech G Pro X Superlight 2', brand: 'Logitech G', category: 'mouse',
-      price: 129.99, msrp: 159.99, rating: 4.7,
+      price: 149.99, msrp: 159.99, rating: 4.7,
       highlight: 'The esports standard: ~60g, flawless sensor, multi-day battery.',
       features: ['~60g ultralight', 'HERO 2 sensor (32K DPI)', 'Lightspeed wireless', 'Up to 95h battery'],
       tags: ['wireless', 'lightweight', 'ambidextrous', 'fps', 'clawgrip', 'palmgrip', 'highdpi', 'premium'],
@@ -935,7 +935,7 @@
     },
     {
       id: 'audeze-maxwell', name: 'Audeze Maxwell', brand: 'Audeze', category: 'headset',
-      price: 299.99, msrp: 329.99, rating: 4.7,
+      price: 249.99, msrp: 299.99, rating: 4.7,
       highlight: 'A planar-magnetic wireless headset with audiophile-grade sound for gaming.',
       features: ['90mm planar drivers', 'Broadcast-quality boom mic', '~80h battery', 'Multi-platform'],
       tags: ['wireless', 'hifi', 'detachableMic', 'comfortLongSession', 'multiplatform', 'premium'],
@@ -1048,6 +1048,33 @@
       features: ['1080p/60 video', 'Sony STARVIS sensor', 'Manual Camera Hub controls', 'Onboard memory'],
       tags: ['1080p', 'autofocus', 'lowlight', 'streaming', 'wired', 'premium'],
       valueNote: 'Excellent 1080p streaming image with pro software control.'
+    },
+    {
+      id: 'razer-viper-v3-pro', name: 'Razer Viper V3 Pro', brand: 'Razer', category: 'mouse',
+      price: 129.99, msrp: 159.99, rating: 4.8,
+      highlight: 'The esports champion: ~54g symmetrical shape with true 8K wireless polling.',
+      features: ['~54g ultralight', 'Focus Pro 35K sensor', '8000Hz HyperPolling wireless', 'Up to 95h battery'],
+      tags: ['wireless', 'lightweight', 'ambidextrous', 'fps', 'clawgrip', 'palmgrip', 'highdpi', 'premium'],
+      valueNote: 'A pro-circuit favorite that routinely drops near $120 — watch for the Viper V4 Pro pushing this one lower.',
+      url: 'https://www.razer.com/gaming-mice/razer-viper-v3-pro'
+    },
+    {
+      id: 'hyperx-cloud-3-wireless', name: 'HyperX Cloud III Wireless', brand: 'HyperX', category: 'headset',
+      price: 149.99, msrp: 169.99, rating: 4.6,
+      highlight: 'The comfort-king Cloud, cut loose: 120-hour battery and 2.4GHz lossless audio.',
+      features: ['Up to 120h battery', '2.4GHz wireless (USB-C dongle)', 'Angled 53mm drivers', 'Detachable noise-cancel mic'],
+      tags: ['wireless', 'surround', 'detachableMic', 'comfortLongSession', 'multiplatform', 'premium'],
+      valueNote: 'All the legendary Cloud comfort with marathon battery life; frequently dips to ~$130 on sale.',
+      url: 'https://hyperx.com/products/hyperx-cloud-iii-wireless'
+    },
+    {
+      id: 'keychron-k8-pro', name: 'Keychron K8 Pro (QMK/VIA)', brand: 'Keychron', category: 'keyboard',
+      price: 89.99, msrp: 99.99, rating: 4.6,
+      highlight: 'A TKL hot-swap board with full QMK/VIA remapping and wireless — rare at this price.',
+      features: ['QMK/VIA fully programmable', 'Hot-swappable switches', 'Bluetooth 5.1 + USB-C', 'Aluminum frame + gasket mount'],
+      tags: ['mechanical', 'tkl', 'wireless', 'wired', 'hotswap', 'customizable', 'budget'],
+      valueNote: 'One of the cheapest ways into QMK/VIA wireless; often on sale around $75.',
+      url: 'https://www.keychron.com/products/keychron-k8-pro-qmk-via-wireless-mechanical-keyboard'
     }
   ];
 
