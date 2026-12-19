@@ -131,7 +131,7 @@
     },
     {
       id: 'sony-dualsense', name: 'Sony DualSense Wireless Controller', brand: 'Sony', category: 'controller',
-      price: 69.99, msrp: 74.99, rating: 4.7,
+      price: 74.99, msrp: 74.99, rating: 4.7,
       highlight: 'Haptic feedback and adaptive triggers make PS5 games feel alive.',
       features: ['Haptic feedback', 'Adaptive triggers', 'Built-in mic', 'USB-C rechargeable'],
       tags: ['playstation', 'pc', 'wireless', 'premium', 'comfortGrip'],
@@ -214,6 +214,15 @@
       valueNote: 'The most comfortable ultralight for larger hands and palm-grippers. (Right-handed; lefties — see the DeathAdder Left-Handed Edition or an ambidextrous pick.)'
     },
     {
+      id: 'razer-deathadder-v4-pro', name: 'Razer DeathAdder V4 Pro', brand: 'Razer', category: 'mouse',
+      price: 149.99, msrp: 169.99, rating: 4.8,
+      url: 'https://www.razer.com/gaming-mice/razer-deathadder-v4-pro',
+      highlight: 'The 2025 esports flagship: 56g, an all-optical build, and a true 8000Hz wireless dongle.',
+      features: ['Ultra-light 56g shell', 'Focus Pro 45K optical sensor', '8000Hz HyperPolling wireless dongle', 'Up to 150-hour battery'],
+      tags: ['wireless', 'lightweight', 'ergonomic', 'righthanded', 'fps', 'palmgrip', 'highdpi', 'premium'],
+      valueNote: 'The newest benchmark reviewers call the esports mouse to beat — but the older V3 Pro is cheaper and nearly as good, so only pay up if you want the 8K dongle and extra battery.'
+    },
+    {
       id: 'razer-viper-v2', name: 'Razer Viper V2 Pro', brand: 'Razer', category: 'mouse',
       price: 99.99, msrp: 149.99, rating: 4.6,
       highlight: 'Symmetrical ultralight built for raw competitive speed.',
@@ -249,11 +258,19 @@
     /* ---------------- HEADSETS ---------------- */
     {
       id: 'hyperx-cloud-2', name: 'HyperX Cloud II', brand: 'HyperX', category: 'headset',
-      price: 79.99, msrp: 99.99, rating: 4.7,
+      price: 49.99, msrp: 79.99, rating: 4.7,
       highlight: 'The legendary comfort-king headset that has topped budget lists for years.',
       features: ['Memory-foam ear cushions', 'Virtual 7.1 surround', 'Detachable noise-cancel mic', 'Multi-platform'],
       tags: ['wired', 'surround', 'detachableMic', 'comfortLongSession', 'multiplatform', 'budget'],
-      valueNote: 'Still one of the best value headsets you can buy, period.'
+      valueNote: 'Still one of the best value headsets you can buy, period — now routinely around $50.'
+    },
+    {
+      id: 'steelseries-arctis-nova-5', name: 'SteelSeries Arctis Nova 5 Wireless', brand: 'SteelSeries', category: 'headset',
+      price: 112.99, msrp: 129.99, rating: 4.4,
+      highlight: 'A do-it-all wireless headset with a companion app and 100+ game audio presets.',
+      features: ['2.4GHz + Bluetooth wireless', 'Nova Companion app EQ presets', 'Retractable ClearCast mic', 'Up to 60-hour battery with fast charge'],
+      tags: ['wireless', 'multiplatform', 'comfortLongSession', 'surround'],
+      valueNote: 'Punches well above its price and frequently drops under $100 on sale — a standout value in wireless.'
     },
     {
       id: 'razer-blackshark-v2-pro', name: 'Razer BlackShark V2 Pro', brand: 'Razer', category: 'headset',
@@ -715,6 +732,14 @@
       features: ['TMR drift-free sticks', 'Hall-effect triggers', 'Back buttons + profiles', '2.4G + Bluetooth + dock'],
       tags: ['pc', 'switch', 'wireless', 'pro', 'hallEffect', 'customizable', 'comfortGrip', 'budget'],
       valueNote: 'An incredible feature set for the price; a top budget-pro pick.'
+    },
+    {
+      id: '8bitdo-ultimate-2c', name: '8BitDo Ultimate 2C Wireless', brand: '8BitDo', category: 'controller',
+      price: 27.99, msrp: 29.99, rating: 4.6,
+      highlight: 'A ~$30 PC controller with Hall-effect sticks that reviewers say beats pricier pads.',
+      features: ['Hall-effect joysticks (drift-proof)', '2.4GHz dongle + USB-C', 'Rumble + custom profiles', '8BitDo Ultimate Software support'],
+      tags: ['pc', 'wireless', 'hallEffect', 'customizable', 'comfortGrip', 'budget'],
+      valueNote: 'Astonishing value — drift-proof sticks and a solid feel for roughly half the price of a first-party pad.'
     },
     {
       id: 'razer-wolverine-v3-pro', name: 'Razer Wolverine V3 Pro', brand: 'Razer', category: 'controller',
