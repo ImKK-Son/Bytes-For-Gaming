@@ -199,7 +199,7 @@
     /* ---------------- MICE ---------------- */
     {
       id: 'logi-superlight-2', name: 'Logitech G Pro X Superlight 2', brand: 'Logitech G', category: 'mouse',
-      price: 129.99, msrp: 159.99, rating: 4.7,
+      price: 149.99, msrp: 159.99, rating: 4.7,
       highlight: 'The esports standard: ~60g, flawless sensor, multi-day battery.',
       features: ['~60g ultralight', 'HERO 2 sensor (32K DPI)', 'Lightspeed wireless', 'Up to 95h battery'],
       tags: ['wireless', 'lightweight', 'ambidextrous', 'fps', 'clawgrip', 'palmgrip', 'highdpi', 'premium'],
@@ -207,7 +207,7 @@
     },
     {
       id: 'razer-deathadder-v3', name: 'Razer DeathAdder V3 Pro', brand: 'Razer', category: 'mouse',
-      price: 119.99, msrp: 149.99, rating: 4.7,
+      price: 99.99, msrp: 149.99, rating: 4.7,
       highlight: 'The ergonomic icon, reborn ultralight for serious FPS players.',
       features: ['Ergonomic right-handed shape', '~63g', 'Focus Pro 30K sensor', 'HyperSpeed wireless'],
       tags: ['wireless', 'lightweight', 'ergonomic', 'righthanded', 'fps', 'palmgrip', 'highdpi', 'premium'],
@@ -249,7 +249,7 @@
     /* ---------------- HEADSETS ---------------- */
     {
       id: 'hyperx-cloud-2', name: 'HyperX Cloud II', brand: 'HyperX', category: 'headset',
-      price: 79.99, msrp: 99.99, rating: 4.7,
+      price: 69.99, msrp: 99.99, rating: 4.7,
       highlight: 'The legendary comfort-king headset that has topped budget lists for years.',
       features: ['Memory-foam ear cushions', 'Virtual 7.1 surround', 'Detachable noise-cancel mic', 'Multi-platform'],
       tags: ['wired', 'surround', 'detachableMic', 'comfortLongSession', 'multiplatform', 'budget'],
@@ -1048,6 +1048,35 @@
       features: ['1080p/60 video', 'Sony STARVIS sensor', 'Manual Camera Hub controls', 'Onboard memory'],
       tags: ['1080p', 'autofocus', 'lowlight', 'streaming', 'wired', 'premium'],
       valueNote: 'Excellent 1080p streaming image with pro software control.'
+    },
+
+    /* ---- NEW (2026-12-20 price check) ---- */
+    {
+      id: 'logi-g309', name: 'Logitech G309 Lightspeed', brand: 'Logitech G', category: 'mouse',
+      price: 69.99, msrp: 89.99, rating: 4.5,
+      url: 'https://www.logitechg.com/en-us/products/gaming-mice/g309-lightspeed-gaming-mouse.html',
+      highlight: 'HERO 2 performance and Lightspeed wireless in a comfy, genuinely affordable shell.',
+      features: ['HERO 2 sensor (up to 44K DPI)', 'Lightspeed + Bluetooth', 'POWERPLAY wireless charging ready', 'Long battery life on a single AA'],
+      tags: ['wireless', 'righthanded', 'fps', 'palmgrip', 'clawgrip', 'highdpi', 'budget'],
+      valueNote: 'Brings flagship HERO 2 tracking down to a mainstream price; frequently on sale near $60.'
+    },
+    {
+      id: 'turtlebeach-stealth-600-g3', name: 'Turtle Beach Stealth 600 Gen 3', brand: 'Turtle Beach', category: 'headset',
+      price: 89.99, msrp: 99.99, rating: 4.3,
+      url: 'https://www.turtlebeach.com/products/stealth-600-gen-3',
+      highlight: 'A multi-platform wireless headset with big, warm sound at a budget-friendly price.',
+      features: ['50mm Nanoclear drivers', 'Simultaneous 2.4GHz + Bluetooth', '~80h battery', 'Flip-to-mute mic'],
+      tags: ['wireless', 'multiplatform', 'comfortLongSession', 'detachableMic', 'budget'],
+      valueNote: 'One of the best value multi-platform wireless headsets; dips to $90 or lower regularly.'
+    },
+    {
+      id: 'asus-rog-scope-ii-96', name: 'ASUS ROG Strix Scope II 96 Wireless', brand: 'ASUS ROG', category: 'keyboard',
+      price: 159.99, msrp: 179.99, rating: 4.5,
+      url: 'https://rog.asus.com/us/keyboards/keyboards/compact/rog-strix-scope-ii-96-wireless/',
+      highlight: 'A 96% tri-mode wireless board with pre-lubed switches, sound-dampening foam, and a dedicated dial.',
+      features: ['96% compact layout', 'Tri-mode: 2.4GHz / Bluetooth / USB', 'Pre-lubed ROG NX switches', 'PBT keycaps + dampening foam'],
+      tags: ['wireless', 'mechanical', 'compact', 'rgb', 'premium', 'customizable'],
+      valueNote: 'Keeps the numpad while staying compact; strong typing feel out of the box.'
     }
   ];
 
