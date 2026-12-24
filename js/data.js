@@ -131,7 +131,7 @@
     },
     {
       id: 'sony-dualsense', name: 'Sony DualSense Wireless Controller', brand: 'Sony', category: 'controller',
-      price: 69.99, msrp: 74.99, rating: 4.7,
+      price: 74.99, msrp: 74.99, rating: 4.7,
       highlight: 'Haptic feedback and adaptive triggers make PS5 games feel alive.',
       features: ['Haptic feedback', 'Adaptive triggers', 'Built-in mic', 'USB-C rechargeable'],
       tags: ['playstation', 'pc', 'wireless', 'premium', 'comfortGrip'],
@@ -1048,6 +1048,35 @@
       features: ['1080p/60 video', 'Sony STARVIS sensor', 'Manual Camera Hub controls', 'Onboard memory'],
       tags: ['1080p', 'autofocus', 'lowlight', 'streaming', 'wired', 'premium'],
       valueNote: 'Excellent 1080p streaming image with pro software control.'
+    },
+
+    /* ---------------- 2026-12-24 additions ---------------- */
+    {
+      id: 'razer-viper-v3-pro', name: 'Razer Viper V3 Pro', brand: 'Razer', category: 'mouse',
+      price: 119.99, msrp: 159.99, rating: 4.8,
+      highlight: 'The esports champion, refined — ~54g, true 8K wireless, and a flawless sensor.',
+      features: ['~54g symmetrical shape', 'Focus Pro 35K Gen-2 sensor', 'True 8000Hz HyperPolling wireless', 'Up to 95-hour battery'],
+      tags: ['wireless', 'lightweight', 'ambidextrous', 'fps', 'clawgrip', 'highdpi', 'premium'],
+      valueNote: 'The pro-tour default. With the V4 Pro now out, the V3 Pro sees frequent discounts — a smarter buy than its sticker suggests.',
+      url: 'https://www.razer.com/gaming-mice/razer-viper-v3-pro'
+    },
+    {
+      id: 'hyperx-cloud-3-wireless', name: 'HyperX Cloud III Wireless', brand: 'HyperX', category: 'headset',
+      price: 149.99, msrp: 169.99, rating: 4.6,
+      highlight: 'The comfort legend cuts the cord — a 120-hour battery and the signature cozy fit.',
+      features: ['Up to 120-hour battery', '2.4GHz wireless', 'Angled 53mm drivers', 'Detachable 10mm mic'],
+      tags: ['wireless', 'surround', 'detachableMic', 'comfortLongSession', 'multiplatform', 'premium'],
+      valueNote: 'Marathon battery life plus the Cloud comfort people already trust — strong value in wireless.',
+      url: 'https://hyperx.com/products/hyperx-cloud-iii-wireless-gaming-headset'
+    },
+    {
+      id: 'corsair-k70-core', name: 'Corsair K70 CORE RGB', brand: 'Corsair', category: 'keyboard',
+      price: 69.99, msrp: 99.99, rating: 4.4,
+      highlight: 'Pre-lubed linear switches and a sound-dampened build at a mainstream price.',
+      features: ['Full-size + media dial', 'Pre-lubed MLX Red linear switches', 'Sound-dampening foam', 'Per-key RGB'],
+      tags: ['mechanical', 'fullsize', 'wired', 'rgb', 'linear', 'budget'],
+      valueNote: 'A lot of keyboard for the money — smooth, quiet, and often on sale well under MSRP.',
+      url: 'https://www.corsair.com/us/en/p/keyboards/ch-910971e-na/k70-core-rgb-mechanical-gaming-keyboard-black-ch-910971e-na'
     }
   ];
 
