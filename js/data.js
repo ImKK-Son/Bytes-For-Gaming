@@ -123,7 +123,7 @@
     },
     {
       id: 'xbox-elite-2', name: 'Xbox Elite Wireless Controller Series 2', brand: 'Xbox', category: 'controller',
-      price: 149.99, msrp: 179.99, rating: 4.5,
+      price: 169.99, msrp: 199.99, rating: 4.5,
       highlight: 'The premium pro-pad: swappable sticks, paddles, and adjustable triggers.',
       features: ['Interchangeable thumbsticks + paddles', 'Adjustable-tension sticks', 'Hair-trigger locks', 'Built-in rechargeable battery'],
       tags: ['pc', 'xbox', 'wireless', 'premium', 'pro', 'customizable', 'comfortGrip'],
@@ -131,7 +131,7 @@
     },
     {
       id: 'sony-dualsense', name: 'Sony DualSense Wireless Controller', brand: 'Sony', category: 'controller',
-      price: 69.99, msrp: 74.99, rating: 4.7,
+      price: 74.99, msrp: 74.99, rating: 4.7,
       highlight: 'Haptic feedback and adaptive triggers make PS5 games feel alive.',
       features: ['Haptic feedback', 'Adaptive triggers', 'Built-in mic', 'USB-C rechargeable'],
       tags: ['playstation', 'pc', 'wireless', 'premium', 'comfortGrip'],
@@ -199,7 +199,7 @@
     /* ---------------- MICE ---------------- */
     {
       id: 'logi-superlight-2', name: 'Logitech G Pro X Superlight 2', brand: 'Logitech G', category: 'mouse',
-      price: 129.99, msrp: 159.99, rating: 4.7,
+      price: 139.99, msrp: 159.99, rating: 4.7,
       highlight: 'The esports standard: ~60g, flawless sensor, multi-day battery.',
       features: ['~60g ultralight', 'HERO 2 sensor (32K DPI)', 'Lightspeed wireless', 'Up to 95h battery'],
       tags: ['wireless', 'lightweight', 'ambidextrous', 'fps', 'clawgrip', 'palmgrip', 'highdpi', 'premium'],
@@ -265,7 +265,7 @@
     },
     {
       id: 'steelseries-arctis-nova-pro', name: 'SteelSeries Arctis Nova Pro Wireless', brand: 'SteelSeries', category: 'headset',
-      price: 279.99, msrp: 349.99, rating: 4.5,
+      price: 259.99, msrp: 349.99, rating: 4.5,
       highlight: 'Flagship audio with active noise cancellation and a hot-swap dual-battery base.',
       features: ['Active noise cancellation', 'Dual-battery hot-swap base', 'Hi-fi drivers', 'Multi-system switching'],
       tags: ['wireless', 'hifi', 'noiseCancel', 'comfortLongSession', 'multiplatform', 'premium'],
@@ -1048,6 +1048,35 @@
       features: ['1080p/60 video', 'Sony STARVIS sensor', 'Manual Camera Hub controls', 'Onboard memory'],
       tags: ['1080p', 'autofocus', 'lowlight', 'streaming', 'wired', 'premium'],
       valueNote: 'Excellent 1080p streaming image with pro software control.'
+    },
+
+    /* ---- RECENTLY ADDED (Dec 2026) ---- */
+    {
+      id: 'razer-viper-v3-pro', name: 'Razer Viper V3 Pro', brand: 'Razer', category: 'mouse',
+      price: 129.99, msrp: 159.99, rating: 4.7,
+      url: 'https://www.razer.com/gaming-mice/razer-viper-v3-pro',
+      highlight: 'A 54g wireless esports flagship with the Focus Pro 35K sensor and 8K-polling support.',
+      features: ['Ultra-light ~54g shape', 'Focus Pro 35K optical sensor', 'Up to 8000Hz polling (adapter)', 'Up to 95h battery over 2.4GHz'],
+      tags: ['wireless', 'lightweight', 'ambidextrous', 'fps', 'clawgrip', 'highdpi', 'premium'],
+      valueNote: 'A pro-tier FPS mouse; now that a newer Viper is out it dips well below MSRP often, so wait for a sale.'
+    },
+    {
+      id: 'logi-pro-x-60', name: 'Logitech G Pro X 60 Lightspeed', brand: 'Logitech G', category: 'keyboard',
+      price: 149.99, msrp: 179.99, rating: 4.3,
+      url: 'https://www.logitechg.com/en-us/products/gaming-keyboards/pro-x-60-wireless-keyboard.html',
+      highlight: 'Logitech\u2019s first 60% wireless board, with GX optical switches and KEYCONTROL mapping.',
+      features: ['Compact 60% layout', 'Lightspeed wireless + Bluetooth', 'GX optical switches', 'KEYCONTROL dual-layer binds'],
+      tags: ['optical', 'compact60', 'wireless', 'rgb', 'linear', 'premium'],
+      valueNote: 'A premium pick for low-sens FPS; steep for a 60%, so it is best bought on discount.'
+    },
+    {
+      id: 'corsair-virtuoso-pro', name: 'Corsair Virtuoso Pro', brand: 'Corsair', category: 'headset',
+      price: 169.99, msrp: 199.99, rating: 4.4,
+      url: 'https://www.corsair.com/us/en/p/gaming-headsets/ca-9011370-na/virtuoso-pro-open-back-streaming-gaming-headset-carbon-ca-9011370-na',
+      highlight: 'An open-back wired headset tuned for the natural, spacious soundstage streamers love.',
+      features: ['Open-back 50mm drivers', 'Detachable broadcast-grade mic', 'Lightweight metal frame', 'Analog 3.5mm + USB adapter'],
+      tags: ['wired', 'openback', 'detachableMic', 'comfortLongSession', 'streaming', 'premium'],
+      valueNote: 'Open-back means big, airy audio but it leaks sound \u2014 ideal for a quiet room, not a shared space.'
     }
   ];
 
