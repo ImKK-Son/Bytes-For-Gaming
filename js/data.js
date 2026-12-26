@@ -180,6 +180,15 @@
       valueNote: 'A long-lasting do-everything board for work and play.'
     },
     {
+      id: 'corsair-k70-core', name: 'Corsair K70 CORE RGB', brand: 'Corsair', category: 'keyboard',
+      price: 79.99, msrp: 99.99, rating: 4.4,
+      url: 'https://www.corsair.com/us/en/p/keyboards/ch-910971e-na/k70-core-rgb-mechanical-gaming-keyboard-black-ch-910971e-na',
+      highlight: 'A full-size board that punches above its price with pre-lubed switches and a sound-dampened case.',
+      features: ['Full-size + volume roller', 'Pre-lubed MLX Red linear switches', 'Two layers of sound dampening', 'Per-key RGB + iCUE'],
+      tags: ['mechanical', 'fullsize', 'wired', 'rgb', 'linear', 'budget'],
+      valueNote: 'Smooth, quiet typing for well under $100 — strong value in the full-size class.'
+    },
+    {
       id: 'steelseries-apex-pro', name: 'SteelSeries Apex Pro TKL', brand: 'SteelSeries', category: 'keyboard',
       price: 189.99, msrp: 219.99, rating: 4.5,
       highlight: 'Adjustable per-key actuation lets you tune feel and speed precisely.',
@@ -207,7 +216,7 @@
     },
     {
       id: 'razer-deathadder-v3', name: 'Razer DeathAdder V3 Pro', brand: 'Razer', category: 'mouse',
-      price: 119.99, msrp: 149.99, rating: 4.7,
+      price: 99.99, msrp: 149.99, rating: 4.7,
       highlight: 'The ergonomic icon, reborn ultralight for serious FPS players.',
       features: ['Ergonomic right-handed shape', '~63g', 'Focus Pro 30K sensor', 'HyperSpeed wireless'],
       tags: ['wireless', 'lightweight', 'ergonomic', 'righthanded', 'fps', 'palmgrip', 'highdpi', 'premium'],
@@ -220,6 +229,15 @@
       features: ['~58g ambidextrous shape', 'Focus Pro 30K sensor', 'Optical switches', 'HyperSpeed wireless'],
       tags: ['wireless', 'lightweight', 'ambidextrous', 'fps', 'clawgrip', 'highdpi', 'premium'],
       valueNote: 'Frequently discounted to a great price for its tier.'
+    },
+    {
+      id: 'razer-viper-v3-pro', name: 'Razer Viper V3 Pro', brand: 'Razer', category: 'mouse',
+      price: 129.99, msrp: 159.99, rating: 4.8,
+      url: 'https://www.razer.com/gaming-mice/razer-viper-v3-pro',
+      highlight: 'The 55g esports benchmark — pro-proven shape with true 8K wireless polling.',
+      features: ['~55g symmetrical shape', 'Focus Pro 35K Gen-2 sensor', 'Optical Gen-3 switches', '8,000Hz HyperPolling wireless'],
+      tags: ['wireless', 'lightweight', 'ambidextrous', 'fps', 'clawgrip', 'highdpi', 'premium'],
+      valueNote: 'The current go-to for competitive FPS; regularly dips toward $100 on sale.'
     },
     {
       id: 'logi-g502x', name: 'Logitech G502 X', brand: 'Logitech G', category: 'mouse',
@@ -909,12 +927,21 @@
     },
     {
       id: 'hyperx-cloud-3', name: 'HyperX Cloud III', brand: 'HyperX', category: 'headset',
-      price: 99.99, msrp: 99.99, rating: 4.6,
+      price: 79.99, msrp: 99.99, rating: 4.6,
       url: 'https://hyperx.com/products/hyperx-cloud-iii-gaming-headset',
       highlight: 'The comfort legend, refined — superb wired sound and mic for the money.',
       features: ['Angled 53mm drivers', 'Detachable 10mm mic', 'Memory foam + suede-like pads', 'Multi-platform'],
       tags: ['wired', 'surround', 'detachableMic', 'comfortLongSession', 'multiplatform', 'budget'],
       valueNote: 'A near-default recommendation for wired value.'
+    },
+    {
+      id: 'sony-pulse-elite', name: 'Sony PULSE Elite Wireless Headset', brand: 'Sony', category: 'headset',
+      price: 139.99, msrp: 149.99, rating: 4.4,
+      url: 'https://www.playstation.com/accessories/pulse-elite-wireless-headset/',
+      highlight: 'Lossless PlayStation Link audio for PS5 with rich planar-driver sound.',
+      features: ['Planar magnetic drivers', 'PlayStation Link + Bluetooth', 'Retractable boom mic', 'Charging hanger included'],
+      tags: ['wireless', 'surround', 'comfortLongSession', 'multiplatform', 'premium'],
+      valueNote: 'The best-sounding first-party PS5 headset; frequently drops near $109.'
     },
     {
       id: 'razer-kraken-v4', name: 'Razer Kraken V4', brand: 'Razer', category: 'headset',
